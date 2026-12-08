@@ -39,8 +39,10 @@ while True:
         else:
             print(f"Error: '{item}' not found in inventory.")
 
-    elif choice == "5":
+    elif choice == "4":
+        inventory.sort()
         print("thank you for using  the inventory control system")
         break
     else:
         print("invalid choice! please enter a valid number from 1 to 5.")
+    
